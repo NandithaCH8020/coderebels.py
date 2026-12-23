@@ -88,12 +88,12 @@ def get_gemini_model():
     try:
         return st.secrets.get(
             "GEMINI_MODEL",
-            "gemini-3.8-flash"
+            "gemini-2.5-flash"
         )
     except Exception:
         return os.getenv(
             "GEMINI_MODEL",
-            "gemini-3.8-flash"
+            "gemini-2.5-flash"
         )
 
 
