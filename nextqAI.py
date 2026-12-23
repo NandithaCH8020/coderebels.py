@@ -2276,4 +2276,4 @@ else:
 
                 due_rows.append({
                     "Topic": topic,
-                    "Revision da
+                    "Revision dashboard"
