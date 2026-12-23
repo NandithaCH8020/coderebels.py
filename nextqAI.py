@@ -2275,5 +2275,8 @@ else:
                     )
 
                 due_rows.append({
-                    "Topic": topic,
-                    "Revision dashboard"
+                  "Topic": topic,
+                  "Revision date": due_date.strftime("%d %B %Y"),
+                  "Status": status,
+                  "Accuracy": f"{accuracy:.0f}%"
+})
